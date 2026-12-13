@@ -44,7 +44,7 @@ The goal is to create a simple, motion-activated monitoring system that avoids k
 
 \## Hardware Components
 
-
+BOM TABLE
 
 | Component         | Purpose                           |
 
