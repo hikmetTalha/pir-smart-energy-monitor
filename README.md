@@ -147,3 +147,4 @@ The physical circuit was assembled and tested separately using the actual hardwa
 
 The physical circuit was assembled and tested using an ESP32 development board.
 
+<img width="1536" height="2040" alt="WhatsApp Image 2026-11-22 at 22 39 13" src="https://github.com/user-attachments/assets/68632116-41b2-4c46-b00d-e63f17de1f9b" />
