@@ -142,7 +142,8 @@ The physical circuit was assembled and tested separately using the actual hardwa
 
 **Note:** The Wokwi diagram is a wiring reference, not a KiCad schematic or a PCB design.
 
-![Wokwi Circuit Diagram](images/wokwi-circuit.png)
+<img width="950" height="603" alt="wokwi-circuit" src="https://github.com/user-attachments/assets/5517fc34-2279-4bd4-a688-ada684eb85ac" />
+
 
 The physical circuit was assembled and tested using an ESP32 development board.
 
