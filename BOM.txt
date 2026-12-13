@@ -1,0 +1,10 @@
+
+Component,Quantity,Purpose
+ESP32 DevKit,1,Main microcontroller
+PIR Motion Sensor,1,Motion detection
+DHT11,1,Temperature and humidity measurement
+SSD1306 OLED Display,1,Display sensor readings
+LED,1,Activity indicator
+220 Ohm Resistor,1,LED current limiting
+Breadboard,1,Circuit assembly
+Jumper Wires,Several,Electrical connections
