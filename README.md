@@ -130,9 +130,19 @@ Required libraries:
 
 
 
-The Wokwi circuit diagram is included as a visual reference for the component connections.
+## Circuit Diagram and Hardware Documentation
 
+The circuit diagram for this project was created using Wokwi to document the component connections.
 
+I chose Wokwi instead of KiCad because my main goal was to create a clear visual representation of the wiring and connections rather than design a custom PCB.
+
+The diagram represents the ESP32, PIR motion sensor, DHT sensor, OLED display, and LED connections.
+
+The physical circuit was assembled and tested separately using the actual hardware.
+
+**Note:** The Wokwi diagram is a wiring reference, not a KiCad schematic or a PCB design.
+
+![Wokwi Circuit Diagram](images/wokwi-circuit.png)
 
 The physical circuit was assembled and tested using an ESP32 development board.
 
